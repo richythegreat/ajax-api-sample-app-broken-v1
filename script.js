@@ -7,7 +7,7 @@ async function loadJoke() {
   cardEl.classList.add("hidden");
 
   try {
-    const response = fetch("https://v2.jokeapi.dev/joke/Any?type=twopart");
+    const response = fetch("https://jokeapi.dev/");
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
     const data = response.json();
